@@ -88,3 +88,8 @@ Grace period before point drain starts exists for 0.5 seconds to account for cor
 
 ## Credits
 - **`NFSPluginSDK`** by **Berkay Yigit ([@berkayylmao](https://github.com/berkayylmao))**
+
+<img width="800" height="450" alt="NFSMW_2026 12 14-19 22-ezgif com-video-to-gif-converter(2)" src="https://github.com/user-attachments/assets/a4d876eb-5c6a-4588-8ef1-7e6855a7462a" />
+<img width="800" height="450" alt="NFSMW_2026 12 14-19 22-ezgif com-video-to-gif-converter(3)" src="https://github.com/user-attachments/assets/d1e83472-be19-49de-bf84-e158ee93bbfd" />
+
+
