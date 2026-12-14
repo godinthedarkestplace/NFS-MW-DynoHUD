@@ -28,10 +28,15 @@ Falling below your rank's required speed floor triggers progressive point drain
 
 D: No drain
 C: `< 150 km/h`: `-50 pts/s`
+
 B: `< 150 km/h`: `-100 pts/s` | `< 200 km/h`: `-50 pts/s`
+
 A: `< 150 km/h`: `-200 pts/s` | `< 200 km/h`: `-100 pts/s` | `< 250 km/h`: `-50 pts/s`
+
 S: `< 150 km/h`: `-600 pts/s` | `< 200 km/h`: `-300 pts/s` | `< 250 km/h`: `-150 pts/s` | `< 300 km/h`: `-50 pts/s`
+
 SS: `< 150 km/h`: `-800 pts/s` | `< 200 km/h`: `-400 pts/s` | `< 250 km/h`: `-200 pts/s` | `< 300 km/h`: `-100 pts/s`
+
 SSS: `< 150 km/h`: `-2000 pts/s` | `< 200 km/h`: `-1000 pts/s` | `< 250 km/h`: `-500 pts/s` | `< 300 km/h`: `-250 pts/s`
 
 Scoring goes up to a maximum of 20000 points.
