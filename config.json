@@ -1,0 +1,80 @@
+{
+  "hud": {
+    "x": 73,
+    "y": 26,
+    "click_through": false,
+    "refresh_ms": 33,
+    "speed_unit": "kmh",
+    "show_blacklist_strip": true,
+    "show_main_graph": true,
+    "show_nos_graph": true,
+    "show_ind_graph": true,
+    "show_accel_traction": true,
+    "show_drag_timers": true,
+    "show_combos": true,
+    "show_bottom_combo": true,
+    "hide_combo_meter": false,
+    "mini_mode": false,
+    "combo_overlay_x": 1206,
+    "combo_overlay_y": 877,
+    "combo_only_mode": false,
+    "auto_shop_popup": true
+  },
+  "memory": {
+    "process_name": "speed.exe",
+    "speed_is_mps": true,
+    "pointers": {
+      "rpm": {
+        "base_offset": "0x00589088",
+        "offsets": [
+          2288
+        ]
+      },
+      "speed": {
+        "base_offset": "0x0",
+        "offsets": []
+      },
+      "gear": {
+        "base_offset": "0x0",
+        "offsets": []
+      }
+    }
+  },
+  "vignette": {
+    "enabled": true,
+    "thickness_px": 9,
+    "opacity": 0.28,
+    "color_mode": "rank",
+    "custom_color": "#FF4D6D",
+    "pulse": true
+  },
+  "vlted_engine": {
+    "car_name": "Example VltEd Profile",
+    "torque_unit": "lb-ft",
+    "idle_rpm": 850.0,
+    "redline_rpm": 7000.0,
+    "max_rpm": 7800.0,
+    "torque_curve": [
+      165.0,
+      205.0,
+      240.0,
+      268.0,
+      285.0,
+      292.0,
+      282.0,
+      258.0,
+      220.0
+    ],
+    "upgrade_multiplier": 1.0,
+    "curb_mass_kg": 1450.0
+  },
+  "rank_colors": {
+    "D": "#7D8590",
+    "C": "#2dfa16",
+    "B": "#1e5fd7",
+    "A": "#a975f0",
+    "S": "#ff1cfa",
+    "SS": "#ffa620",
+    "SSS": "#9f0038"
+  }
+}
