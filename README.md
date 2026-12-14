@@ -89,6 +89,14 @@ Grace period before point drain starts exists for 0.5 seconds to account for cor
 ## Credits
 - **`NFSPluginSDK`** by **Berkay Yigit ([@berkayylmao](https://github.com/berkayylmao))**
 
+## Screenshots
+
+<img width="691" height="628" alt="Screenshot 2026-12-14 190515" src="https://github.com/user-attachments/assets/b5454ab1-95f8-4fef-962b-1fe260fefd55" />
+<img width="686" height="628" alt="Screenshot 2026-12-14 191547" src="https://github.com/user-attachments/assets/1f4465c5-7170-4c66-9c0e-db7ce15cfde7" />
+<img width="432" height="556" alt="Screenshot 2026-12-14 191515" src="https://github.com/user-attachments/assets/70469161-cb3b-4979-8a41-603ee2ee7aa5" />
+<img width="691" height="635" alt="Screenshot 2026-12-14 190533" src="https://github.com/user-attachments/assets/42a3bd67-872f-4610-a361-63efd5b0ef1a" />
+
+
 <img width="800" height="450" alt="NFSMW_2026 12 14-19 22-ezgif com-video-to-gif-converter(2)" src="https://github.com/user-attachments/assets/a4d876eb-5c6a-4588-8ef1-7e6855a7462a" />
 <img width="800" height="450" alt="NFSMW_2026 12 14-19 22-ezgif com-video-to-gif-converter(3)" src="https://github.com/user-attachments/assets/d1e83472-be19-49de-bf84-e158ee93bbfd" />
 
