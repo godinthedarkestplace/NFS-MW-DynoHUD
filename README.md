@@ -9,7 +9,7 @@
 Reads live mechanical output straight from `IEngine::GetHorsePower()` and `ITransmission::GetDriveTorque()`, cross-referenced with your car's exact VltEd `engine` torque curve.
 Graphs the output real-time.
 
-(HP, WHP, PSI, NOS, Acceleration, 0-X time.)
+(HP, WHP, TQ, PSI, NOS, Acceleration, 0-X time.)
 
 ### Performance Index
 
