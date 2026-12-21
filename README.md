@@ -1,3 +1,5 @@
+<img width="1769" height="1133" alt="dynamometer2" src="https://github.com/user-attachments/assets/8d773985-a3dd-4c1e-80c9-fb918038f1bb" />
+
 # NFS-MW-DynoHUD
 
 >In-game dyno telemetry, Blacklist performance ranking, DMC-style combo scoring for **Need for Speed: Most Wanted (2005)**.
